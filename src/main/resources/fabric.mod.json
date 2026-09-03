@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft-towns-towers-c2me-compat",
+  "version": "0.1.0-local",
+  "name": "PlainCraft Towns and Towers C2ME Compat",
+  "description": "Limits snowy taiga village grass decoration spread so C2ME never receives the original in_square burst.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "local.plaincrafttownstowerscompat.PlainCraftTownsTowersCompat"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "t_and_t": "1.13.9"
+  }
+}
