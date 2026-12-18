@@ -1,8 +1,15 @@
 .gradle/
 build/
 out/
+run/
+runs/
+logs/
+*.log
 .idea/
 *.iml
+.vscode/
 bin/
+__pycache__/
+*.pyc
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
